@@ -2,7 +2,27 @@
 
 ### or
 
-## The Rukmini Lectures for 1929.
+# The Rukmini Lectures for 1929.
+
+### By
+
+## Vidya Rathnakara
+
+## Pandit V. R. Narasimhacharya
+
+### Sri P. S. Mahadeva Sastrigal,
+
+### Asthana Vidwan,
+
+### Sringeri Mutt,
+
+### Sanyasi Gramam,
+
+### Tirunelveli Junction.
+
+#### Printed at the Kesari Printing Works,
+
+## Madras 1930.
 
 ---
 
