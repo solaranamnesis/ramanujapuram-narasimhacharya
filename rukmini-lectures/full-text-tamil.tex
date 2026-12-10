@@ -1,1 +1,104 @@
-#
+%XeLaTeX
+\documentclass{article}
+\setlength{\emergencystretch}{25pt}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+
+\setdefaultlanguage{english}
+\setotherlanguages{tamil,greek}
+
+% Set main font (used for English, the default language)
+\setmainfont[Ligatures=TeX]{Charis SIL}
+\newfontfamily{\englishfont}[Ligatures=TeX]{Charis SIL}
+
+% Set specific fonts for other languages
+\newfontfamily{\greekfont}[Script=Greek]{Gentium}
+\newfontfamily{\tamilfont}[Script=Tamil,ItalicFont={NotoSerifTamilSlanted-Regular},BoldFont={NotoSerifTamil-Bold}]{FreeSerif}
+\newcommand{\TamilText}[1]{\texttamil{#1}}
+\newcommand{\TamilItalic}[1]{\texttamil{\emph{#1}}}
+\newcommand{\TamilBold}[1]{\texttamil{\textbf{#1}}}
+\newcommand{\tam}[1]{\TamilText{#1}}
+\newcommand{\tamitalic}[1]{\TamilItalic{#1}}
+\newcommand{\tambold}[1]{\TamilBold{#1}}
+\newcommand{\TamilHead}[1]{\TamilItalic{#1}}
+\newcommand{\TamilEtymon}[1]{\TamilText{#1}}
+\newcommand{\Translit}[1]{\emph{#1}}
+\defaultfontfeatures{Scale=MatchLowercase}
+\def\arraystretch{1.15}
+\usepackage{tocloft}
+\cftsetindents{subsubsection}{5em}{5em}
+\cftsetindents{subsection}{3em}{5em}
+\cftsetindents{section}{0em}{5em}
+\usepackage{graphicx}
+\graphicspath{ {./ } }
+\usepackage[figurename=]{caption}
+\usepackage{float}
+
+\usepackage[dvipsnames]{xcolor}
+\usepackage[object=vectorian]{pgfornament} %% http://altermundus.com/pages/tkz/ornament/index.html
+
+\begin{document}
+\begin{titlepage} % Suppresses headers and footers on the title page
+	\centering % Centre everything on the title page
+	%\scshape % Use small caps for all text on the title page
+
+	%————————————————
+	%	Title
+	%————————————————
+
+	\rule{\textwidth}{1.6pt}\vspace*{-\baselineskip}\vspace*{2pt} % Thick horizontal rule
+	\rule{\textwidth}{0.4pt} % Thin horizontal rule
+	
+	\vspace{1\baselineskip} % Whitespace above the title
+	
+	{\scshape\Huge The Tamil Plutarch}
+	
+	\vspace{1\baselineskip} % Whitespace above the title
+
+	\rule{\textwidth}{0.4pt}\vspace*{-\baselineskip}\vspace{3.2pt} % Thin horizontal rule
+	\rule{\textwidth}{1.6pt} % Thick horizontal rule
+	
+	\vspace{1\baselineskip} % Whitespace after the title block
+	
+	%————————————————
+	%	Subtitle
+	%————————————————
+	
+
+    {\scshape\small Sri Navaneetham} 
+
+    \vspace{0.5\baselineskip}
+    
+    {\scshape\footnotesize The Rukmini Lectures for 1929} 
+
+    \vspace{1.0\baselineskip}
+
+    {\scshape\small By \large Pandit V. R. Narasimhacharya}
+    
+    \vspace{2.0\baselineskip}
+        
+    {\scshape\small } % Subtitle or further description
+
+	%————————————————
+	%	Editor(s)
+	%————————————————
+
+    \vspace*{\fill}
+
+	\vspace{1\baselineskip}
+
+    {\scshape\small Printed at the Kesari Printing Works\\ Madras 1930}
+		
+	\vspace{0.25\baselineskip} % Whitespace after the title block
+
+    {\scshape\small Solar Anamnesis Edition}% Publication year}
+
+	{\scshape\footnotesize CC0 1.0 Universal} % Publisher
+\end{titlepage}
+\clearpage
+\tableofcontents
+\clearpage
+
+\end{document}
